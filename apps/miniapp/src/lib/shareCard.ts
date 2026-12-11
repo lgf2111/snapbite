@@ -86,12 +86,12 @@ function loadImage(url: string): Promise<HTMLImageElement> {
   });
 }
 
-// The real SnapBite logo (bundled at /icon.png, same-origin). Cached across
+// The real SnapBite logo (bundled at /icon.svg, same-origin). Cached across
 // renders. Falls back to the drawn mark if it can't load.
 let logoPromise: Promise<HTMLImageElement | null> | null = null;
 function loadLogo(): Promise<HTMLImageElement | null> {
   if (!logoPromise) {
-    logoPromise = loadImage('/icon.png').catch(() => null);
+    logoPromise = loadImage('/icon.svg').catch(() => null);
   }
   return logoPromise;
 }

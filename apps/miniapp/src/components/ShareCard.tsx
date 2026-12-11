@@ -51,7 +51,7 @@ export function ShareCard({ photoUrl, title, calories, proteinG, carbsG, fatG }:
         ) : (
           // No photo is a plain panel with the wordmark, never a broken frame.
           <div className="flex size-full items-center justify-center gap-[2.5cqw]">
-            <img src="/icon.png" alt="" className="size-[10cqw] rounded-control" />
+            <img src="/icon.svg" alt="" className="size-[10cqw] rounded-control" />
             <span className="text-[4.2cqw] leading-[1.2] font-semibold">SnapBite</span>
           </div>
         )}
@@ -61,7 +61,7 @@ export function ShareCard({ photoUrl, title, calories, proteinG, carbsG, fatG }:
             data-testid="share-card-wordmark"
             className="bg-background text-foreground absolute top-3 left-3 flex max-w-[40%] items-center gap-[1.4cqw] rounded-control py-[1.1cqw] pr-[2.4cqw] pl-[1.1cqw]"
           >
-            <img src="/icon.png" alt="" className="size-[5.2cqw] shrink-0 rounded-control" />
+            <img src="/icon.svg" alt="" className="size-[5.2cqw] shrink-0 rounded-control" />
             <span className="min-w-0 truncate text-[3.2cqw] leading-none font-semibold">
               SnapBite
             </span>
